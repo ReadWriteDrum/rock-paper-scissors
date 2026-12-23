@@ -1,3 +1,6 @@
+let computerScore = 0;
+let humanScore = 0;
+
 function getComputerChoice() {
   const randomNumber = Math.floor(Math.random() * 3);
   if (randomNumber === 0) {
@@ -22,7 +25,7 @@ function getHumanChoice() {
     return "scissors";
   } else {
     return "That is not a valid selection";
-  }
+  } 
 }
 
 const humanSelection = getHumanChoice();
